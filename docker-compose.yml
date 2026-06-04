@@ -1,0 +1,7 @@
+services:
+  stock-dashboard:
+    build: .
+    container_name: stock-dashboard
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
